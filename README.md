@@ -1,3 +1,16 @@
+## Project Purpose
+
+PatchPilot was developed as part of a group academic project. The objective was not only to build a security-remediation platform, but also to experience the complete software development and testing process as a team.
+
+The work was shared between development and testing activities. While some team members focused on implementing the platform and its features, others focused on testing, checking expected behavior, identifying problems, and documenting results.
+
+Another important objective was to explore the use of Artificial Intelligence during the project. We wanted to understand both its possibilities and its limitations, including situations where AI can provide useful assistance but may also produce inaccurate, incomplete or unsupported answers that require human review.
+
+Ultimately, the project aimed to provide practical experience in two areas:
+
+- **Understanding AI:** exploring its usefulness, reliability, and limitations in software-related tasks.
+- **Understanding software testing:** learning how to plan tests, execute them, evaluate results, identify defects and document evidence.
+
 # PatchPilot
 
 PatchPilot is an academic security-remediation workflow application. It helps a user import findings, review and prioritize them, request remediation guidance, assign tasks, and record verification evidence.
@@ -60,10 +73,8 @@ See [backend setup and API notes](backend/README.md) and [frontend setup and scr
 
 - Backend suite: from `backend/`, run `python -m pytest tests -q`. The test fixture selects isolated in-memory SQLite databases. The retained Tester 2 report records 71 backend tests passed for its stated baseline; this is historical evidence, not a claim that tests were run during a fresh setup.
 - Frontend checks: from `frontend/`, run `npm run lint`, `npm run typecheck`, `npm run build`, and `npm run test:verification-state`. `npm run test:parsers` runs scanner parser tests. The recorded combined Node test command is documented in `frontend/README.md`.
-- Current Tester 1 manual QA: 5 passed, 0 failed, 0 blocked, and 48 not run across 53 executable MVP cases. TC-007 remains deferred. See [manual execution report](documentation/TEST_EXECUTION_REPORT.md) and [test case register](documentation/TEST_CASES.md).
+- Tester 1 manual QA: See [test case register](documentation/TEST_CASES.md).
 - Tester 2 automation and its detailed evidence are reported separately in [Tester 2 report](documentation/evidence/tester-2/TESTER_2_FINAL_REPORT.md).
-
-## Limitations and safe use
 
 This MVP has no authentication, authorization, user isolation, or private conversation ownership. Do not deploy it for public or multi-user use with sensitive data. It does not create GitHub issues or pull requests, integrate with GitHub, apply patches, or deploy changes. AI output is advisory and requires human review. A completed remediation task is not verification; record evidence separately.
 
